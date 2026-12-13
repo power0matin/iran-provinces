@@ -4,6 +4,9 @@ import { dirname } from "node:path";
 const INPUT = "data/provinces/index.json";
 const OUTPUT_DIR = "data/exports";
 const data = JSON.parse(readFileSync(INPUT, "utf8"));
+if (!Array.isArray(data.provinces) || data.provinces.length !== 31) {
+  throw new Error("Expected exactly 31 provinces in the canonical dataset.");
+}
 
 function csvCell(value) {
   const text = value == null ? "" : String(value);
