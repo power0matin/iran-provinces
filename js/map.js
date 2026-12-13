@@ -102,16 +102,9 @@
   }
   function nameFor(props = {}) {
     const fa = props.nameFa || props.name_fa || props.NAME_FA || props.Prov_FA;
-    if (fa) return String(fa).trim();
-
-    return _neatEN(
-      props.nameEn ||
-        props.name_en ||
-        props.NAME_1 ||
-        props.NAME ||
-        props.Prov_EN ||
-        ""
-    );
+    const en = props.nameEn || props.name_en || props.NAME_1 || props.NAME || props.Prov_EN;
+    const preferred = (document.dir || "ltr") === "rtl" ? fa || en : en || fa;
+    return preferred ? (preferred === en ? _neatEN(preferred) : String(preferred).trim()) : "";
   }
 
   function navigateToByProps(props) {
@@ -168,9 +161,12 @@
     layer.on("mouseout", hide);
 
     layer.on("click", () => navigateToByProps(props));
-    layer.on("keypress", (e) => {
-      const k = e.originalEvent.key;
-      if (k === "Enter" || k === " ") navigateToByProps(props);
+    layer.on("keydown", (e) => {
+      const key = e.originalEvent.key;
+      if (key === "Enter" || key === " ") {
+        e.originalEvent.preventDefault();
+        navigateToByProps(props);
+      }
     });
 
     if (layer.getElement) {
@@ -179,6 +175,7 @@
         if (path) {
           path.setAttribute("tabindex", "0");
           path.setAttribute("role", "link");
+          path.setAttribute("aria-label", label);
         }
       });
     }
@@ -188,9 +185,10 @@
   async function loadGeo() {
     try {
       status && (status.textContent = "Loading…");
-      const res = await fetch("data/geo/iran-provinces.geojson", {
-        cache: "no-store",
-      });
+      const res = await fetch("data/geo/iran-provinces.geojson");
+      if (!res.ok) {
+        throw new Error(`GeoJSON request failed: HTTP ${res.status}`);
+      }
       const data = await res.json();
 
       geojson = L.geoJSON(data, {
