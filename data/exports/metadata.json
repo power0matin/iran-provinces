@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "1404 تقسیمات کشوری / 1405 برآورد جمعیت",
+  "lastUpdated": "2026-09-04",
+  "administrativeDivisionsYear": 1404,
+  "populationYear": 1405,
+  "populationType": "برآورد رسمی مرکز آمار ایران",
+  "recordCounts": {
+    "provinces": 31,
+    "counties": 484,
+    "countyCityEntries": 1481,
+    "provinceCityEntries": 1478,
+    "attractions": 478
+  },
+  "sources": {
+    "administrativeDivisions": "https://github.com/Hameds/IranCountryDivisions (نسخه ۱۴۰۴، بر پایه فایل جغرافیایی سالانه مرکز آمار ایران)",
+    "population": "https://iranstatis.com/downloads/a01010002/ (برآورد رسمی جمعیت استان‌ها برای سال ۱۴۰۵، منبع اعلام‌شده: مرکز آمار ایران)",
+    "area": "https://fa.wikipedia.org/wiki/فهرست_استان‌های_ایران (جدول مساحت استان‌ها؛ ارجاع به منابع رسمی وزارت کشور/مرکز آمار)"
+  },
+  "notes": [
+    "فهرست شهرستان‌ها و شهرها بر پایه تقسیمات کشوری ۱۴۰۴ است؛ مناطق شهری (مانند تهران ۱) به‌عنوان شهر مستقل وارد نشده‌اند.",
+    "جمعیت استان‌ها برآورد سال ۱۴۰۵ است، نه نتیجه سرشماری؛ آخرین سرشماری عمومی کاملِ قابل مقایسه، سرشماری ۱۳۹۵ است.",
+    "در فهرست شهرستان‌ها، cityCount تعداد شهرهای رسمی همان شهرستان را نشان می‌دهد و cities در سطح استان نام‌های یکتا را برای جست‌وجوی سریع نگه می‌دارد."
+  ],
+  "files": [
+    "provinces.csv",
+    "counties.csv",
+    "cities.csv",
+    "province-cities.csv",
+    "attractions.csv"
+  ]
+}
