@@ -138,6 +138,46 @@ for (const [index, feature] of geoFeatures.entries()) {
   if (province && province.nameFa !== nameFa) errors.push(`geojson: nameFa mismatch for "${id}"`);
   if (!feature.geometry || !["Polygon", "MultiPolygon"].includes(feature.geometry.type) || !Array.isArray(feature.geometry.coordinates)) {
     errors.push(`geojson: "${id || index}" must have Polygon or MultiPolygon geometry`);
+    continue;
+  }
+
+  const polygons = feature.geometry.type === "Polygon"
+    ? [feature.geometry.coordinates]
+    : feature.geometry.coordinates;
+  if (!Array.isArray(polygons) || !polygons.length) {
+    errors.push(`geojson: "${id || index}" has no polygon coordinates`);
+    continue;
+  }
+  for (const [polygonIndex, polygon] of polygons.entries()) {
+    if (!Array.isArray(polygon) || !polygon.length) {
+      errors.push(`geojson: "${id || index}" polygon ${polygonIndex} has no rings`);
+      continue;
+    }
+    for (const [ringIndex, ring] of polygon.entries()) {
+      if (!Array.isArray(ring) || ring.length < 4) {
+        errors.push(`geojson: "${id || index}" polygon ${polygonIndex} ring ${ringIndex} must contain at least four positions`);
+        continue;
+      }
+      let ringValid = true;
+      for (const position of ring) {
+        if (!Array.isArray(position) || position.length < 2 ||
+            !Number.isFinite(position[0]) || !Number.isFinite(position[1]) ||
+            position[0] < -180 || position[0] > 180 ||
+            position[1] < -90 || position[1] > 90) {
+          ringValid = false;
+          break;
+        }
+      }
+      if (!ringValid) {
+        errors.push(`geojson: "${id || index}" polygon ${polygonIndex} ring ${ringIndex} contains an invalid longitude/latitude position`);
+        continue;
+      }
+      const first = ring[0];
+      const last = ring[ring.length - 1];
+      if (first[0] !== last[0] || first[1] !== last[1]) {
+        errors.push(`geojson: "${id || index}" polygon ${polygonIndex} ring ${ringIndex} is not closed`);
+      }
+    }
   }
 }
 if (geoFeatures.length !== provinces.length) errors.push(`geojson has ${geoFeatures.length} features, expected ${provinces.length}`);
