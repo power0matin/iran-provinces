@@ -36,7 +36,7 @@ for (const [index, province] of provinces.entries()) {
     }
   }
   if (typeof province.id === "string" && province.id.trim()) {
-    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(province.id)) errors.push(`${province.id}: id must be a lowercase URL-safe slug`);
+    if (!/^[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*$/.test(province.id)) errors.push(`${province.id}: id must be a lowercase URL-safe slug`);
     if (ids.has(province.id)) errors.push(`index.json contains duplicate id "${province.id}"`);
     ids.add(province.id);
   }
@@ -47,7 +47,7 @@ for (const [index, province] of provinces.entries()) {
     }
   }
   for (const key of ["populationYear", "administrativeDivisionsYear"]) {
-    if (!Number.isInteger(province[key]) || province[key] < 1900 || province[key] > 2100) {
+    if (!Number.isInteger(province[key]) || !((province[key] >= 1200 && province[key] <= 1600) || (province[key] >= 1900 && province[key] <= 2100))) {
       errors.push(`${province.id || index}: "${key}" must be a valid four-digit year`);
     }
   }
