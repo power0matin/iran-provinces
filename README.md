@@ -28,12 +28,6 @@
 
 A modern, responsive, bilingual (FA/EN) web app to **explore Iran’s provinces** with a **clickable map**, **search**, **animated dark mode**, and **rich province pages** (intro, counties, cities, attractions). Built with vanilla HTML/CSS/JS and **no build step** (Leaflet, Font Awesome and Vazirmatn load from CDNs)—perfect for GitHub Pages.
 
-## 📦 Downloadable data
-
-Machine-readable exports are available in [`data/exports/`](data/exports/): provinces, counties, county-level cities, province-level city names, and attractions in CSV, plus dataset metadata and source notes.
-
-CSV files use UTF-8 with a BOM for spreadsheet compatibility. See [`data/exports/README.md`](data/exports/README.md) for field definitions, data-year conventions, and regeneration instructions.
-
 ## ✨ Highlights
 
 - 🗺️ **Interactive map** (Leaflet + GeoJSON) with province deep links
