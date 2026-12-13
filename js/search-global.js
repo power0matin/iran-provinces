@@ -7,10 +7,14 @@
   if (!form || !input) return;
 
   // ---------- Utils ----------
-  const normEn = (s="") => String(s)
-    .toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g,"")
-    .replace(/[_-]+/g," ").replace(/[^a-z\s]/g," ").replace(/\s+/g," ").trim();
-  const normFa = (s="") => String(s).replace(/\s+/g," ").trim();
+  const normEn = (s = "") => String(s)
+    .toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "")
+    .replace(/[_-]+/g, " ").replace(/[^a-z\s]/g, " ").replace(/\s+/g, " ").trim();
+  const normFa = (s = "") => String(s)
+    .normalize("NFKC").replace(/\u200c/g, " ")
+    .replace(/[يى]/g, "ی").replace(/ك/g, "ک").replace(/[أإآ]/g, "ا")
+    .replace(/ۀ/g, "ه").replace(/[\u064B-\u065F\u0670]/g, "").replace(/[ـ]/g, "")
+    .replace(/[\s]+/g, " ").trim();
 
   // Resolve which label to show (respect document dir)
   const showLabel = (p) => (document.dir || "ltr") === "rtl"
@@ -41,7 +45,7 @@
 
   async function loadMaps(){
     if (IdMap.ready) return;
-    async function load(p){ try{ const r=await fetch(p,{cache:"no-store"}); return r.ok? r.json():null; }catch{return null;} }
+    async function load(p){ try{ const r=await fetch(p); return r.ok? r.json():null; }catch{return null;} }
     const slug = await (load("data/provinces/slug-map.json")) || [];
     const idx  = await (load("data/provinces/index.json")) || { provinces:[] };
 
@@ -94,6 +98,8 @@
   list.setAttribute("role","listbox");
   list.setAttribute("id","sb-suggest");
   list.hidden = true;
+  input.setAttribute("aria-controls", list.id);
+  input.setAttribute("aria-expanded", "false");
   form.appendChild(list);
 
   // Minimal styles (safe defaults; feel free to style in CSS)
@@ -115,6 +121,8 @@
     const results = searchList(q);
     if (!results.length){ hideList(); return; }
     list.hidden = false;
+    input.setAttribute("aria-expanded", "true");
+    input.removeAttribute("aria-activedescendant");
     list.innerHTML = results.map((p,i)=>{
       const label = showLabel(p);
       const html = highlight(label, q);
@@ -137,7 +145,13 @@
     });
   }
 
-  function hideList(){ list.hidden = true; list.innerHTML = ""; activeIndex = -1; }
+  function hideList(){
+    list.hidden = true;
+    list.innerHTML = "";
+    activeIndex = -1;
+    input.setAttribute("aria-expanded", "false");
+    input.removeAttribute("aria-activedescendant");
+  }
   function go(id){ if (id) location.href = `province.html?id=${encodeURIComponent(id)}`; }
 
   // active item handling
@@ -146,6 +160,7 @@
     list.querySelectorAll('.sb-item[aria-selected="true"]').forEach(n=>n.setAttribute("aria-selected","false"));
     el.setAttribute("aria-selected","true");
     activeIndex = Array.prototype.indexOf.call(list.children, el);
+    if (el.id) input.setAttribute("aria-activedescendant", el.id);
     const r = el.getBoundingClientRect();
     const L = list.getBoundingClientRect();
     if (r.top < L.top) list.scrollTop -= (L.top - r.top) + 6;
