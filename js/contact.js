@@ -151,22 +151,27 @@
     try {
       const raw = localStorage.getItem(LSK);
       if (!raw) return;
-      const d = JSON.parse(raw);
-      if (d.name) nameEl.value = d.name;
-      if (d.email) emailEl.value = d.email;
-      if (d.subject) subjectEl.value = d.subject;
-      if (d.message) messageEl.value = d.message;
+      const draft = JSON.parse(raw);
+      if (!draft || typeof draft !== "object" || Array.isArray(draft)) return;
+      if (typeof draft.name === "string") nameEl.value = draft.name;
+      if (typeof draft.email === "string") emailEl.value = draft.email;
+      if (typeof draft.subject === "string") subjectEl.value = draft.subject;
+      if (typeof draft.message === "string") messageEl.value = draft.message;
       updateCounter();
     } catch {}
   }
   function clearDraft() {
+    clearTimeout(draftTimer);
+    draftTimer = null;
     try {
       localStorage.removeItem(LSK);
     } catch {}
   }
 
   function updateCounter() {
-    msgCount.textContent = String(messageEl.value.length);
+    if (msgCount && messageEl) {
+      msgCount.textContent = String(messageEl.value.length);
+    }
   }
 
   function isEmail(v) {
@@ -239,9 +244,10 @@
     form.reset();
     clearDraft();
     updateCounter();
-    $$("input,textarea,select", form).forEach((el) =>
-      el.classList.remove("invalid")
-    );
+    $("input,textarea,select", form).forEach((el) => {
+      el.classList.remove("invalid");
+      el.setAttribute("aria-invalid", "false");
+    });
   });
 
   form?.addEventListener("submit", (e) => {
