@@ -128,18 +128,22 @@
 
   function normalizeText(value = "") {
     return String(value)
-      .trim()
+      .normalize("NFKC")
       .toLowerCase()
-      .replace(/\u200c/g, " ") // ZWNJ
+      .normalize("NFKD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/\u200c/g, " ")
       .replace(/[يى]/g, "ی")
       .replace(/ك/g, "ک")
       .replace(/[أإآ]/g, "ا")
       .replace(/ۀ/g, "ه")
-      .replace(/[ًٌٍَُِّْ]/g, "")
+      .replace(/[\u064B-\u065F\u0670]/g, "")
       .replace(/[ـ]/g, "")
       .replace(/&/g, " and ")
       .replace(/[-_]+/g, " ")
-      .replace(/\s+/g, " ");
+      .replace(/[^\p{L}\p{N}\s]/gu, " ")
+      .replace(/\s+/g, " ")
+      .trim();
   }
 
   function normalizeProvince(raw) {
@@ -333,7 +337,6 @@
 
     try {
       const response = await fetch(ENDPOINT, {
-        cache: "no-store",
         signal: controller.signal,
         headers: {
           Accept: "application/json",

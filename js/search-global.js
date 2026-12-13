@@ -7,10 +7,27 @@
   if (!form || !input) return;
 
   // ---------- Utils ----------
-  const normEn = (s="") => String(s)
-    .toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g,"")
-    .replace(/[_-]+/g," ").replace(/[^a-z\s]/g," ").replace(/\s+/g," ").trim();
-  const normFa = (s="") => String(s).replace(/\s+/g," ").trim();
+  const normalizeText = (value = "") => {
+    return String(value)
+      .normalize("NFKC")
+      .toLowerCase()
+      .normalize("NFKD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/\u200c/g, " ")
+      .replace(/[يى]/g, "ی")
+      .replace(/ك/g, "ک")
+      .replace(/[أإآ]/g, "ا")
+      .replace(/ۀ/g, "ه")
+      .replace(/[\u064B-\u065F\u0670]/g, "")
+      .replace(/[ـ]/g, "")
+      .replace(/&/g, " and ")
+      .replace(/[-_]+/g, " ")
+      .replace(/[^\p{L}\p{N}\s]/gu, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+  };
+  const normEn = normalizeText;
+  const normFa = normalizeText;
 
   // Resolve which label to show (respect document dir)
   const showLabel = (p) => (document.dir || "ltr") === "rtl"
@@ -20,15 +37,29 @@
   // Highlight a substring in a label (safe/cheap)
   function highlight(label, query) {
     if (!query) return escapeHtml(label);
-    const q = (document.dir || "ltr") === "rtl" ? normFa(query) : normEn(query);
-    const lNorm = (document.dir || "ltr") === "rtl" ? normFa(label) : normEn(label);
-    const idx = lNorm.indexOf(q);
-    if (idx < 0) return escapeHtml(label);
-    // map back to original indices (approximate by counting codepoints)
-    const pre  = label.slice(0, idx);
-    const mid  = label.slice(idx, idx + query.length);
-    const post = label.slice(idx + query.length);
-    return `${escapeHtml(pre)}<mark>${escapeHtml(mid)}</mark>${escapeHtml(post)}`;
+    const normalizedQuery = normalizeText(query);
+    const characters = Array.from(label);
+    const starts = [];
+    const ends = [];
+    let normalizedLabel = "";
+    characters.forEach((character, index) => {
+      for (const part of Array.from(normalizeText(character))) {
+        if (part === " " && (!normalizedLabel || normalizedLabel.endsWith(" "))) continue;
+        normalizedLabel += part;
+        starts.push(index);
+        ends.push(index + 1);
+      }
+    });
+    while (normalizedLabel.startsWith(" ")) { normalizedLabel = normalizedLabel.slice(1); starts.shift(); ends.shift(); }
+    while (normalizedLabel.endsWith(" ")) { normalizedLabel = normalizedLabel.slice(0, -1); starts.pop(); ends.pop(); }
+    const matchIndex = normalizedLabel.indexOf(normalizedQuery);
+    if (matchIndex < 0 || !normalizedQuery) return escapeHtml(label);
+    const start = starts[matchIndex];
+    const end = ends[matchIndex + Array.from(normalizedQuery).length - 1];
+    if (start == null || end == null) return escapeHtml(label);
+    return escapeHtml(characters.slice(0, start).join("")) + "<mark>" +
+      escapeHtml(characters.slice(start, end).join("")) + "</mark>" +
+      escapeHtml(characters.slice(end).join(""));
   }
   function escapeHtml(s) {
     return String(s).replace(/[&<>"']/g, m => ({
@@ -41,7 +72,7 @@
 
   async function loadMaps(){
     if (IdMap.ready) return;
-    async function load(p){ try{ const r=await fetch(p,{cache:"no-store"}); return r.ok? r.json():null; }catch{return null;} }
+    async function load(p){ try{ const r=await fetch(p); return r.ok? r.json():null; }catch{return null;} }
     const slug = await (load("data/provinces/slug-map.json")) || [];
     const idx  = await (load("data/provinces/index.json")) || { provinces:[] };
 
@@ -94,6 +125,8 @@
   list.setAttribute("role","listbox");
   list.setAttribute("id","sb-suggest");
   list.hidden = true;
+  input.setAttribute("aria-controls", list.id);
+  input.setAttribute("aria-expanded", "false");
   form.appendChild(list);
 
   // Minimal styles (safe defaults; feel free to style in CSS)
@@ -115,15 +148,19 @@
     const results = searchList(q);
     if (!results.length){ hideList(); return; }
     list.hidden = false;
+    input.setAttribute("aria-expanded", "true");
+    input.removeAttribute("aria-activedescendant");
     list.innerHTML = results.map((p,i)=>{
       const label = showLabel(p);
       const html = highlight(label, q);
       return `
-        <button type="button" role="option" class="sb-item" data-id="${p.id}" aria-selected="${i===0?'true':'false'}">
+        <button type="button" role="option" id="sb-option-${i}" class="sb-item" data-id="${p.id}" aria-selected="${i===0?'true':'false'}">
           <span class="sb-label">${html}</span>
         </button>
       `;
     }).join("");
+    activeIndex = list.children.length ? 0 : -1;
+    if (activeIndex >= 0) input.setAttribute("aria-activedescendant", list.children[activeIndex].id);
     // basic item styles
     list.querySelectorAll(".sb-item").forEach(btn=>{
       Object.assign(btn.style, {
@@ -137,7 +174,13 @@
     });
   }
 
-  function hideList(){ list.hidden = true; list.innerHTML = ""; activeIndex = -1; }
+  function hideList(){
+    list.hidden = true;
+    list.innerHTML = "";
+    activeIndex = -1;
+    input.setAttribute("aria-expanded", "false");
+    input.removeAttribute("aria-activedescendant");
+  }
   function go(id){ if (id) location.href = `province.html?id=${encodeURIComponent(id)}`; }
 
   // active item handling
@@ -146,6 +189,7 @@
     list.querySelectorAll('.sb-item[aria-selected="true"]').forEach(n=>n.setAttribute("aria-selected","false"));
     el.setAttribute("aria-selected","true");
     activeIndex = Array.prototype.indexOf.call(list.children, el);
+    if (el.id) input.setAttribute("aria-activedescendant", el.id);
     const r = el.getBoundingClientRect();
     const L = list.getBoundingClientRect();
     if (r.top < L.top) list.scrollTop -= (L.top - r.top) + 6;
