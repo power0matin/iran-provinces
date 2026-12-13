@@ -337,7 +337,6 @@
 
     try {
       const response = await fetch(ENDPOINT, {
-        cache: "no-store",
         signal: controller.signal,
         headers: {
           Accept: "application/json",
