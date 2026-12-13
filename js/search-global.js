@@ -7,14 +7,27 @@
   if (!form || !input) return;
 
   // ---------- Utils ----------
-  const normEn = (s = "") => String(s)
-    .toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "")
-    .replace(/[_-]+/g, " ").replace(/[^a-z\s]/g, " ").replace(/\s+/g, " ").trim();
-  const normFa = (s = "") => String(s)
-    .normalize("NFKC").replace(/\u200c/g, " ")
-    .replace(/[يى]/g, "ی").replace(/ك/g, "ک").replace(/[أإآ]/g, "ا")
-    .replace(/ۀ/g, "ه").replace(/[\u064B-\u065F\u0670]/g, "").replace(/[ـ]/g, "")
-    .replace(/[\s]+/g, " ").trim();
+  const normalizeText = (value = "") => {
+    return String(value)
+      .normalize("NFKC")
+      .toLowerCase()
+      .normalize("NFKD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/\u200c/g, " ")
+      .replace(/[يى]/g, "ی")
+      .replace(/ك/g, "ک")
+      .replace(/[أإآ]/g, "ا")
+      .replace(/ۀ/g, "ه")
+      .replace(/[\u064B-\u065F\u0670]/g, "")
+      .replace(/[ـ]/g, "")
+      .replace(/&/g, " and ")
+      .replace(/[-_]+/g, " ")
+      .replace(/[^\p{L}\p{N}\s]/gu, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+  };
+  const normEn = normalizeText;
+  const normFa = normalizeText;
 
   // Resolve which label to show (respect document dir)
   const showLabel = (p) => (document.dir || "ltr") === "rtl"
@@ -24,15 +37,29 @@
   // Highlight a substring in a label (safe/cheap)
   function highlight(label, query) {
     if (!query) return escapeHtml(label);
-    const q = (document.dir || "ltr") === "rtl" ? normFa(query) : normEn(query);
-    const lNorm = (document.dir || "ltr") === "rtl" ? normFa(label) : normEn(label);
-    const idx = lNorm.indexOf(q);
-    if (idx < 0) return escapeHtml(label);
-    // map back to original indices (approximate by counting codepoints)
-    const pre  = label.slice(0, idx);
-    const mid  = label.slice(idx, idx + query.length);
-    const post = label.slice(idx + query.length);
-    return `${escapeHtml(pre)}<mark>${escapeHtml(mid)}</mark>${escapeHtml(post)}`;
+    const normalizedQuery = normalizeText(query);
+    const characters = Array.from(label);
+    const starts = [];
+    const ends = [];
+    let normalizedLabel = "";
+    characters.forEach((character, index) => {
+      for (const part of Array.from(normalizeText(character))) {
+        if (part === " " && (!normalizedLabel || normalizedLabel.endsWith(" "))) continue;
+        normalizedLabel += part;
+        starts.push(index);
+        ends.push(index + 1);
+      }
+    });
+    while (normalizedLabel.startsWith(" ")) { normalizedLabel = normalizedLabel.slice(1); starts.shift(); ends.shift(); }
+    while (normalizedLabel.endsWith(" ")) { normalizedLabel = normalizedLabel.slice(0, -1); starts.pop(); ends.pop(); }
+    const matchIndex = normalizedLabel.indexOf(normalizedQuery);
+    if (matchIndex < 0 || !normalizedQuery) return escapeHtml(label);
+    const start = starts[matchIndex];
+    const end = ends[matchIndex + Array.from(normalizedQuery).length - 1];
+    if (start == null || end == null) return escapeHtml(label);
+    return escapeHtml(characters.slice(0, start).join("")) + "<mark>" +
+      escapeHtml(characters.slice(start, end).join("")) + "</mark>" +
+      escapeHtml(characters.slice(end).join(""));
   }
   function escapeHtml(s) {
     return String(s).replace(/[&<>"']/g, m => ({
