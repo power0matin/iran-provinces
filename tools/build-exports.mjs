@@ -7,7 +7,7 @@ const data = JSON.parse(readFileSync(INPUT, "utf8"));
 
 function csvCell(value) {
   const text = value == null ? "" : String(value);
-  return /[",\r\n]/.test(text) ? `"${text.replace(/"/g, `""`)}"` : text;
+  return /[",\r\n]/.test(text) ? '"' + text.replace(/"/g, '""') + '"' : text;
 }
 
 function toCsv(rows) {
