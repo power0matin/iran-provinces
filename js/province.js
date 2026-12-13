@@ -687,7 +687,6 @@
 
     try {
       const response = await fetch(INDEX_URL, {
-        cache: "no-store",
         signal: controller.signal,
         headers: {
           Accept: "application/json",
