@@ -17,3 +17,5 @@ jobs:
         run: for file in js/*.js tools/*.mjs; do node --check "$file"; done
       - name: Validate data, map ids and i18n keys
         run: node tools/validate-data.mjs
+      - name: Verify downloadable data exports
+        run: node tools/build-exports.mjs --check
