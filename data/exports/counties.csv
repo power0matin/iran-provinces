@@ -1,0 +1,485 @@
+﻿province_id,province_name_fa,province_name_en,county_name,declared_city_count,listed_city_count,administrative_divisions_year
+alborz,البرز,Alborz,کرج,6,6,1404
+alborz,البرز,Alborz,ساوجبلاغ,4,4,1404
+alborz,البرز,Alborz,نظرآباد,2,2,1404
+alborz,البرز,Alborz,طالقان,1,1,1404
+alborz,البرز,Alborz,اشتهارد,2,2,1404
+alborz,البرز,Alborz,فردیس,2,2,1404
+alborz,البرز,Alborz,چهارباغ,1,1,1404
+ardabil,اردبیل,Ardabil,اردبیل,4,4,1404
+ardabil,اردبیل,Ardabil,بیله سوار,2,2,1404
+ardabil,اردبیل,Ardabil,خلخال,3,3,1404
+ardabil,اردبیل,Ardabil,مشگین شهر,7,7,1404
+ardabil,اردبیل,Ardabil,گرمی,2,2,1404
+ardabil,اردبیل,Ardabil,پارس آباد,4,4,1404
+ardabil,اردبیل,Ardabil,کوثر,2,2,1404
+ardabil,اردبیل,Ardabil,نمین,3,3,1404
+ardabil,اردبیل,Ardabil,نیر,2,2,1404
+ardabil,اردبیل,Ardabil,سرعین,2,2,1404
+ardabil,اردبیل,Ardabil,اصلاندوز,2,2,1404
+ardabil,اردبیل,Ardabil,انگوت,2,2,1404
+east-azerbaijan,آذربایجان شرقی,East Azerbaijan,اهر,1,1,1404
+east-azerbaijan,آذربایجان شرقی,East Azerbaijan,تبریز,6,6,1404
+east-azerbaijan,آذربایجان شرقی,East Azerbaijan,سراب,4,4,1404
+east-azerbaijan,آذربایجان شرقی,East Azerbaijan,مراغه,2,2,1404
+east-azerbaijan,آذربایجان شرقی,East Azerbaijan,مرند,6,6,1404
+east-azerbaijan,آذربایجان شرقی,East Azerbaijan,میانه,4,4,1404
+east-azerbaijan,آذربایجان شرقی,East Azerbaijan,هشترود,2,2,1404
+east-azerbaijan,آذربایجان شرقی,East Azerbaijan,بناب,2,2,1404
+east-azerbaijan,آذربایجان شرقی,East Azerbaijan,بستان آباد,3,3,1404
+east-azerbaijan,آذربایجان شرقی,East Azerbaijan,شبستر,12,12,1404
+east-azerbaijan,آذربایجان شرقی,East Azerbaijan,کلیبر,2,2,1404
+east-azerbaijan,آذربایجان شرقی,East Azerbaijan,هریس,6,6,1404
+east-azerbaijan,آذربایجان شرقی,East Azerbaijan,جلفا,3,3,1404
+east-azerbaijan,آذربایجان شرقی,East Azerbaijan,ملکان,2,2,1404
+east-azerbaijan,آذربایجان شرقی,East Azerbaijan,آذرشهر,4,4,1404
+east-azerbaijan,آذربایجان شرقی,East Azerbaijan,اسکو,3,3,1404
+east-azerbaijan,آذربایجان شرقی,East Azerbaijan,چاراویماق,1,1,1404
+east-azerbaijan,آذربایجان شرقی,East Azerbaijan,ورزقان,2,2,1404
+east-azerbaijan,آذربایجان شرقی,East Azerbaijan,عجب شیر,2,2,1404
+east-azerbaijan,آذربایجان شرقی,East Azerbaijan,خدا آفرین,3,3,1404
+east-azerbaijan,آذربایجان شرقی,East Azerbaijan,هوراند,1,1,1404
+east-azerbaijan,آذربایجان شرقی,East Azerbaijan,لیلان,1,1,1404
+east-azerbaijan,آذربایجان شرقی,East Azerbaijan,ترکمانچای,1,1,1404
+west-azarbaijan,آذربایجان غربی,West Azerbaijan,ارومیه,5,5,1404
+west-azarbaijan,آذربایجان غربی,West Azerbaijan,پیرانشهر,2,2,1404
+west-azarbaijan,آذربایجان غربی,West Azerbaijan,خوی,6,6,1404
+west-azarbaijan,آذربایجان غربی,West Azerbaijan,سردشت,3,3,1404
+west-azarbaijan,آذربایجان غربی,West Azerbaijan,سلماس,2,2,1404
+west-azarbaijan,آذربایجان غربی,West Azerbaijan,ماکو,2,2,1404
+west-azarbaijan,آذربایجان غربی,West Azerbaijan,مهاباد,3,3,1404
+west-azarbaijan,آذربایجان غربی,West Azerbaijan,میاندوآب,2,2,1404
+west-azarbaijan,آذربایجان غربی,West Azerbaijan,نقده,2,2,1404
+west-azarbaijan,آذربایجان غربی,West Azerbaijan,بوکان,2,2,1404
+west-azarbaijan,آذربایجان غربی,West Azerbaijan,شاهین دژ,3,3,1404
+west-azarbaijan,آذربایجان غربی,West Azerbaijan,تکاب,2,2,1404
+west-azarbaijan,آذربایجان غربی,West Azerbaijan,اشنویه,2,2,1404
+west-azarbaijan,آذربایجان غربی,West Azerbaijan,چالدران,2,2,1404
+west-azarbaijan,آذربایجان غربی,West Azerbaijan,پلدشت,2,2,1404
+west-azarbaijan,آذربایجان غربی,West Azerbaijan,چایپاره,2,2,1404
+west-azarbaijan,آذربایجان غربی,West Azerbaijan,شوط,3,3,1404
+west-azarbaijan,آذربایجان غربی,West Azerbaijan,چهاربرج,1,1,1404
+west-azarbaijan,آذربایجان غربی,West Azerbaijan,باروق,1,1,1404
+west-azarbaijan,آذربایجان غربی,West Azerbaijan,میرآباد,1,1,1404
+bushehr,بوشهر,Bushehr,بوشهر,6,6,1404
+bushehr,بوشهر,Bushehr,تنگستان,3,3,1404
+bushehr,بوشهر,Bushehr,دشتستان,9,9,1404
+bushehr,بوشهر,Bushehr,دشتی,4,4,1404
+bushehr,بوشهر,Bushehr,دیر,5,5,1404
+bushehr,بوشهر,Bushehr,کنگان,4,4,1404
+bushehr,بوشهر,Bushehr,گناوه,2,2,1404
+bushehr,بوشهر,Bushehr,دیلم,2,2,1404
+bushehr,بوشهر,Bushehr,جم,4,4,1404
+bushehr,بوشهر,Bushehr,عسلویه,4,4,1404
+chaharmahal-and-bakhtiari,چهارمحال و بختیاری,Chaharmahal and Bakhtiari,بروجن,6,6,1404
+chaharmahal-and-bakhtiari,چهارمحال و بختیاری,Chaharmahal and Bakhtiari,شهرکرد,8,8,1404
+chaharmahal-and-bakhtiari,چهارمحال و بختیاری,Chaharmahal and Bakhtiari,فارسان,7,7,1404
+chaharmahal-and-bakhtiari,چهارمحال و بختیاری,Chaharmahal and Bakhtiari,لردگان,3,3,1404
+chaharmahal-and-bakhtiari,چهارمحال و بختیاری,Chaharmahal and Bakhtiari,اردل,4,4,1404
+chaharmahal-and-bakhtiari,چهارمحال و بختیاری,Chaharmahal and Bakhtiari,کوهرنگ,3,3,1404
+chaharmahal-and-bakhtiari,چهارمحال و بختیاری,Chaharmahal and Bakhtiari,کیار,4,4,1404
+chaharmahal-and-bakhtiari,چهارمحال و بختیاری,Chaharmahal and Bakhtiari,سامان,2,2,1404
+chaharmahal-and-bakhtiari,چهارمحال و بختیاری,Chaharmahal and Bakhtiari,بن,3,3,1404
+chaharmahal-and-bakhtiari,چهارمحال و بختیاری,Chaharmahal and Bakhtiari,خانمیرزا,1,1,1404
+chaharmahal-and-bakhtiari,چهارمحال و بختیاری,Chaharmahal and Bakhtiari,فلارد,1,1,1404
+chaharmahal-and-bakhtiari,چهارمحال و بختیاری,Chaharmahal and Bakhtiari,فرخ شهر,1,1,1404
+fars,فارس,Fars,آباده,5,5,1404
+fars,فارس,Fars,استهبان,3,3,1404
+fars,فارس,Fars,اقلید,4,4,1404
+fars,فارس,Fars,جهرم,3,3,1404
+fars,فارس,Fars,داراب,6,6,1404
+fars,فارس,Fars,سپیدان,2,2,1404
+fars,فارس,Fars,شیراز,5,5,1404
+fars,فارس,Fars,فسا,6,6,1404
+fars,فارس,Fars,فیروزآباد,2,2,1404
+fars,فارس,Fars,کازرون,4,4,1404
+fars,فارس,Fars,لارستان,7,7,1404
+fars,فارس,Fars,مرودشت,8,8,1404
+fars,فارس,Fars,ممسنی,3,3,1404
+fars,فارس,Fars,نی ریز,3,3,1404
+fars,فارس,Fars,لامرد,6,6,1404
+fars,فارس,Fars,بوانات,2,2,1404
+fars,فارس,Fars,ارسنجان,1,1,1404
+fars,فارس,Fars,خرم بید,2,2,1404
+fars,فارس,Fars,زرین دشت,3,3,1404
+fars,فارس,Fars,قیرو کارزین,5,5,1404
+fars,فارس,Fars,مهر,6,6,1404
+fars,فارس,Fars,فراشبند,3,3,1404
+fars,فارس,Fars,پاسارگاد,2,2,1404
+fars,فارس,Fars,خنج,2,2,1404
+fars,فارس,Fars,سروستان,2,2,1404
+fars,فارس,Fars,رستم,2,2,1404
+fars,فارس,Fars,گراش,2,2,1404
+fars,فارس,Fars,کوار,4,4,1404
+fars,فارس,Fars,خرامه,4,4,1404
+fars,فارس,Fars,زرقان,3,3,1404
+fars,فارس,Fars,بیضاء,1,1,1404
+fars,فارس,Fars,سرچهان,4,4,1404
+fars,فارس,Fars,کوه چنار,2,2,1404
+fars,فارس,Fars,خفر,2,2,1404
+fars,فارس,Fars,بختگان,3,3,1404
+fars,فارس,Fars,اوز,3,3,1404
+fars,فارس,Fars,جویم,2,2,1404
+gilan,گیلان,Gilan,آستارا,2,2,1404
+gilan,گیلان,Gilan,آستانه اشرفیه,2,2,1404
+gilan,گیلان,Gilan,بندرانزلی,1,1,1404
+gilan,گیلان,Gilan,طوالش,5,5,1404
+gilan,گیلان,Gilan,رشت,7,7,1404
+gilan,گیلان,Gilan,رودبار,7,7,1404
+gilan,گیلان,Gilan,رودسر,5,5,1404
+gilan,گیلان,Gilan,صومعه سرا,5,5,1404
+gilan,گیلان,Gilan,فومن,3,3,1404
+gilan,گیلان,Gilan,لنگرود,5,5,1404
+gilan,گیلان,Gilan,لاهیجان,2,2,1404
+gilan,گیلان,Gilan,شفت,2,2,1404
+gilan,گیلان,Gilan,املش,2,2,1404
+gilan,گیلان,Gilan,رضوانشهر,2,2,1404
+gilan,گیلان,Gilan,سیاهکل,2,2,1404
+gilan,گیلان,Gilan,ماسال,2,2,1404
+gilan,گیلان,Gilan,خمام,2,2,1404
+golestan,گلستان,Golestan,بندرگز,2,2,1404
+golestan,گلستان,Golestan,ترکمن,2,2,1404
+golestan,گلستان,Golestan,علی آباد کتول,4,4,1404
+golestan,گلستان,Golestan,کردکوی,1,1,1404
+golestan,گلستان,Golestan,گرگان,4,4,1404
+golestan,گلستان,Golestan,گنبدکاووس,3,3,1404
+golestan,گلستان,Golestan,مینودشت,3,3,1404
+golestan,گلستان,Golestan,آق قلا,2,2,1404
+golestan,گلستان,Golestan,کلاله,2,2,1404
+golestan,گلستان,Golestan,آزادشهر,3,3,1404
+golestan,گلستان,Golestan,رامیان,4,4,1404
+golestan,گلستان,Golestan,مراوه تپه,2,2,1404
+golestan,گلستان,Golestan,گمیشان,2,2,1404
+golestan,گلستان,Golestan,گالیکش,3,3,1404
+hamadan,همدان,Hamadan,تویسرکان,3,3,1404
+hamadan,همدان,Hamadan,ملایر,7,7,1404
+hamadan,همدان,Hamadan,نهاوند,4,4,1404
+hamadan,همدان,Hamadan,همدان,4,4,1404
+hamadan,همدان,Hamadan,کبودرآهنگ,3,3,1404
+hamadan,همدان,Hamadan,اسدآباد,3,3,1404
+hamadan,همدان,Hamadan,بهار,4,4,1404
+hamadan,همدان,Hamadan,رزن,2,2,1404
+hamadan,همدان,Hamadan,فامنین,1,1,1404
+hamadan,همدان,Hamadan,درگزین,3,3,1404
+hormozgan,هرمزگان,Hormozgan,ابوموسی,2,2,1404
+hormozgan,هرمزگان,Hormozgan,بندر عباس,7,7,1404
+hormozgan,هرمزگان,Hormozgan,بندر لنگه,5,5,1404
+hormozgan,هرمزگان,Hormozgan,قشم,6,6,1404
+hormozgan,هرمزگان,Hormozgan,میناب,7,7,1404
+hormozgan,هرمزگان,Hormozgan,جاسک,2,2,1404
+hormozgan,هرمزگان,Hormozgan,رودان,4,4,1404
+hormozgan,هرمزگان,Hormozgan,حاجی آباد,3,3,1404
+hormozgan,هرمزگان,Hormozgan,بستک,4,4,1404
+hormozgan,هرمزگان,Hormozgan,خمیر,4,4,1404
+hormozgan,هرمزگان,Hormozgan,پارسیان,3,3,1404
+hormozgan,هرمزگان,Hormozgan,سیریک,3,3,1404
+hormozgan,هرمزگان,Hormozgan,بشاگرد,2,2,1404
+ilam,ایلام,Ilam,ایلام,2,2,1404
+ilam,ایلام,Ilam,دره شهر,2,2,1404
+ilam,ایلام,Ilam,دهلران,5,5,1404
+ilam,ایلام,Ilam,چرداول,4,4,1404
+ilam,ایلام,Ilam,مهران,2,2,1404
+ilam,ایلام,Ilam,آبدانان,3,3,1404
+ilam,ایلام,Ilam,ایوان,2,2,1404
+ilam,ایلام,Ilam,ملکشاهی,3,3,1404
+ilam,ایلام,Ilam,سیروان,1,1,1404
+ilam,ایلام,Ilam,بدره,2,2,1404
+ilam,ایلام,Ilam,هلیلان,1,1,1404
+ilam,ایلام,Ilam,چوار,1,1,1404
+isfahan,اصفهان,Isfahan,اردستان,3,3,1404
+isfahan,اصفهان,Isfahan,اصفهان,4,4,1404
+isfahan,اصفهان,Isfahan,خمینی شهر,4,4,1404
+isfahan,اصفهان,Isfahan,خوانسار,2,2,1404
+isfahan,اصفهان,Isfahan,سمیرم,6,6,1404
+isfahan,اصفهان,Isfahan,فریدن,2,2,1404
+isfahan,اصفهان,Isfahan,فریدونشهر,2,2,1404
+isfahan,اصفهان,Isfahan,فلاورجان,11,11,1404
+isfahan,اصفهان,Isfahan,شهرضا,2,2,1404
+isfahan,اصفهان,Isfahan,کاشان,7,7,1404
+isfahan,اصفهان,Isfahan,گلپایگان,3,3,1404
+isfahan,اصفهان,Isfahan,لنجان,9,9,1404
+isfahan,اصفهان,Isfahan,نایین,3,3,1404
+isfahan,اصفهان,Isfahan,نجف آباد,6,6,1404
+isfahan,اصفهان,Isfahan,نطنز,4,4,1404
+isfahan,اصفهان,Isfahan,شاهین شهرو میمه,6,6,1404
+isfahan,اصفهان,Isfahan,مبارکه,7,7,1404
+isfahan,اصفهان,Isfahan,آران و بیدگل,4,4,1404
+isfahan,اصفهان,Isfahan,تیران وکرون,3,3,1404
+isfahan,اصفهان,Isfahan,چادگان,2,2,1404
+isfahan,اصفهان,Isfahan,دهاقان,2,2,1404
+isfahan,اصفهان,Isfahan,برخوار,7,7,1404
+isfahan,اصفهان,Isfahan,خور و بیابانک,3,3,1404
+isfahan,اصفهان,Isfahan,بویین و میاندشت,2,2,1404
+isfahan,اصفهان,Isfahan,کوهپایه,3,3,1404
+isfahan,اصفهان,Isfahan,جرقویه,4,4,1404
+isfahan,اصفهان,Isfahan,ورزنه,1,1,1404
+isfahan,اصفهان,Isfahan,هرند,2,2,1404
+kerman,کرمان,Kerman,بافت,3,3,1404
+kerman,کرمان,Kerman,بم,3,3,1404
+kerman,کرمان,Kerman,جیرفت,5,5,1404
+kerman,کرمان,Kerman,رفسنجان,6,6,1404
+kerman,کرمان,Kerman,زرند,5,5,1404
+kerman,کرمان,Kerman,سیرجان,7,7,1404
+kerman,کرمان,Kerman,شهربابک,5,5,1404
+kerman,کرمان,Kerman,کرمان,13,13,1404
+kerman,کرمان,Kerman,کهنوج,3,3,1404
+kerman,کرمان,Kerman,بردسیر,5,5,1404
+kerman,کرمان,Kerman,راور,2,2,1404
+kerman,کرمان,Kerman,عنبرآباد,3,3,1404
+kerman,کرمان,Kerman,منوجان,2,2,1404
+kerman,کرمان,Kerman,کوهبنان,2,2,1404
+kerman,کرمان,Kerman,رودبارجنوب,1,1,1404
+kerman,کرمان,Kerman,قلعه گنج,3,3,1404
+kerman,کرمان,Kerman,ریگان,3,3,1404
+kerman,کرمان,Kerman,رابر,2,2,1404
+kerman,کرمان,Kerman,فهرج,2,2,1404
+kerman,کرمان,Kerman,انار,2,2,1404
+kerman,کرمان,Kerman,نرماشیر,2,2,1404
+kerman,کرمان,Kerman,فاریاب,2,2,1404
+kerman,کرمان,Kerman,ارزوییه,2,2,1404
+kerman,کرمان,Kerman,گنبکی,1,1,1404
+kerman,کرمان,Kerman,جازموریان,1,1,1404
+kermanshah,کرمانشاه,Kermanshah,اسلام آبادغرب,2,2,1404
+kermanshah,کرمانشاه,Kermanshah,کرمانشاه,5,5,1404
+kermanshah,کرمانشاه,Kermanshah,پاوه,5,5,1404
+kermanshah,کرمانشاه,Kermanshah,سرپل ذهاب,1,1,1404
+kermanshah,کرمانشاه,Kermanshah,سنقر,2,2,1404
+kermanshah,کرمانشاه,Kermanshah,قصرشیرین,2,2,1404
+kermanshah,کرمانشاه,Kermanshah,کنگاور,2,2,1404
+kermanshah,کرمانشاه,Kermanshah,گیلانغرب,2,2,1404
+kermanshah,کرمانشاه,Kermanshah,جوانرود,2,2,1404
+kermanshah,کرمانشاه,Kermanshah,صحنه,2,2,1404
+kermanshah,کرمانشاه,Kermanshah,هرسین,2,2,1404
+kermanshah,کرمانشاه,Kermanshah,ثلاث باباجانی,3,3,1404
+kermanshah,کرمانشاه,Kermanshah,دالاهو,3,3,1404
+kermanshah,کرمانشاه,Kermanshah,روانسر,2,2,1404
+khuzestan,خوزستان,Khuzestan,آبادان,3,3,1404
+khuzestan,خوزستان,Khuzestan,اندیمشک,5,5,1404
+khuzestan,خوزستان,Khuzestan,اهواز,2,2,1404
+khuzestan,خوزستان,Khuzestan,ایذه,1,1,1404
+khuzestan,خوزستان,Khuzestan,بندر ماهشهر,3,3,1404
+khuzestan,خوزستان,Khuzestan,بهبهان,4,4,1404
+khuzestan,خوزستان,Khuzestan,خرمشهر,3,3,1404
+khuzestan,خوزستان,Khuzestan,دزفول,12,12,1404
+khuzestan,خوزستان,Khuzestan,دشت آزادگان,4,4,1404
+khuzestan,خوزستان,Khuzestan,رامهرمز,4,4,1404
+khuzestan,خوزستان,Khuzestan,شادگان,3,3,1404
+khuzestan,خوزستان,Khuzestan,شوشتر,5,5,1404
+khuzestan,خوزستان,Khuzestan,مسجدسلیمان,3,3,1404
+khuzestan,خوزستان,Khuzestan,شوش,3,3,1404
+khuzestan,خوزستان,Khuzestan,باغ ملک,3,3,1404
+khuzestan,خوزستان,Khuzestan,امیدیه,3,3,1404
+khuzestan,خوزستان,Khuzestan,لالی,2,2,1404
+khuzestan,خوزستان,Khuzestan,هندیجان,2,2,1404
+khuzestan,خوزستان,Khuzestan,رامشیر,2,2,1404
+khuzestan,خوزستان,Khuzestan,گتوند,5,5,1404
+khuzestan,خوزستان,Khuzestan,اندیکا,3,3,1404
+khuzestan,خوزستان,Khuzestan,هفتکل,1,1,1404
+khuzestan,خوزستان,Khuzestan,هویزه,2,2,1404
+khuzestan,خوزستان,Khuzestan,باوی,3,3,1404
+khuzestan,خوزستان,Khuzestan,حمیدیه,1,1,1404
+khuzestan,خوزستان,Khuzestan,آغاجاری,2,2,1404
+khuzestan,خوزستان,Khuzestan,کارون,1,1,1404
+khuzestan,خوزستان,Khuzestan,کرخه,2,2,1404
+khuzestan,خوزستان,Khuzestan,دزپارت,1,1,1404
+khuzestan,خوزستان,Khuzestan,صیدون,1,1,1404
+Kohgiluyeh-and-Boyer-Ahmad,کهگیلویه و بویراحمد,Kohgiluyeh and Boyer Ahmad,بویراحمد,4,4,1404
+Kohgiluyeh-and-Boyer-Ahmad,کهگیلویه و بویراحمد,Kohgiluyeh and Boyer Ahmad,کهگیلویه,4,4,1404
+Kohgiluyeh-and-Boyer-Ahmad,کهگیلویه و بویراحمد,Kohgiluyeh and Boyer Ahmad,گچساران,1,1,1404
+Kohgiluyeh-and-Boyer-Ahmad,کهگیلویه و بویراحمد,Kohgiluyeh and Boyer Ahmad,دنا,2,2,1404
+Kohgiluyeh-and-Boyer-Ahmad,کهگیلویه و بویراحمد,Kohgiluyeh and Boyer Ahmad,بهمیی,3,3,1404
+Kohgiluyeh-and-Boyer-Ahmad,کهگیلویه و بویراحمد,Kohgiluyeh and Boyer Ahmad,چرام,2,2,1404
+Kohgiluyeh-and-Boyer-Ahmad,کهگیلویه و بویراحمد,Kohgiluyeh and Boyer Ahmad,باشت,2,2,1404
+Kohgiluyeh-and-Boyer-Ahmad,کهگیلویه و بویراحمد,Kohgiluyeh and Boyer Ahmad,لنده,1,1,1404
+Kohgiluyeh-and-Boyer-Ahmad,کهگیلویه و بویراحمد,Kohgiluyeh and Boyer Ahmad,مارگون,1,1,1404
+kurdistan,کردستان,Kurdistan,بانه,4,4,1404
+kurdistan,کردستان,Kurdistan,بیجار,5,5,1404
+kurdistan,کردستان,Kurdistan,سقز,3,3,1404
+kurdistan,کردستان,Kurdistan,سنندج,3,3,1404
+kurdistan,کردستان,Kurdistan,قروه,5,5,1404
+kurdistan,کردستان,Kurdistan,مریوان,4,4,1404
+kurdistan,کردستان,Kurdistan,دیواندره,3,3,1404
+kurdistan,کردستان,Kurdistan,کامیاران,2,2,1404
+kurdistan,کردستان,Kurdistan,سروآباد,2,2,1404
+kurdistan,کردستان,Kurdistan,دهگلان,2,2,1404
+khorasan-north,خراسان شمالی,North Khorasan,اسفراین,1,1,1404
+khorasan-north,خراسان شمالی,North Khorasan,بجنورد,5,5,1404
+khorasan-north,خراسان شمالی,North Khorasan,جاجرم,3,3,1404
+khorasan-north,خراسان شمالی,North Khorasan,شیروان,5,5,1404
+khorasan-north,خراسان شمالی,North Khorasan,فاروج,2,2,1404
+khorasan-north,خراسان شمالی,North Khorasan,سملقان,3,3,1404
+khorasan-north,خراسان شمالی,North Khorasan,گرمه,3,3,1404
+khorasan-north,خراسان شمالی,North Khorasan,راز و جرگلان,3,3,1404
+khorasan-north,خراسان شمالی,North Khorasan,بام و صفی آباد,1,1,1404
+khorasan-north,خراسان شمالی,North Khorasan,مانه,1,1,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,تایباد,3,3,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,تربت حیدریه,5,5,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,تربت جام,5,5,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,درگز,4,4,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,سبزوار,4,4,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,قوچان,5,5,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,کاشمر,2,2,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,گناباد,4,4,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,مشهد,4,4,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,نیشابور,3,3,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,چناران,3,3,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,خواف,6,6,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,سرخس,2,2,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,فریمان,4,4,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,بردسکن,3,3,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,رشتخوار,2,2,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,کلات,4,4,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,خلیل آباد,2,2,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,مه ولات,3,3,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,بجستان,2,2,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,طرقبه شاندیز,2,2,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,فیروزه,3,3,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,جغتای,2,2,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,زاوه,2,2,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,جوین,2,2,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,باخرز,2,2,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,خوشاب,3,3,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,داورزن,2,2,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,صالح آباد,2,2,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,کوهسرخ,1,1,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,زبرخان,4,4,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,ششتمد,2,2,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,گلبهار,2,2,1404
+khorasan-razavi,خراسان رضوی,Razavi Khorasan,میان جلگه,1,1,1404
+khorasan-south,خراسان جنوبی,South Khorasan,بیرجند,3,3,1404
+khorasan-south,خراسان جنوبی,South Khorasan,درمیان,4,4,1404
+khorasan-south,خراسان جنوبی,South Khorasan,سربیشه,3,3,1404
+khorasan-south,خراسان جنوبی,South Khorasan,قاینات,5,5,1404
+khorasan-south,خراسان جنوبی,South Khorasan,نهبندان,2,2,1404
+khorasan-south,خراسان جنوبی,South Khorasan,سرایان,3,3,1404
+khorasan-south,خراسان جنوبی,South Khorasan,فردوس,3,3,1404
+khorasan-south,خراسان جنوبی,South Khorasan,بشرویه,2,2,1404
+khorasan-south,خراسان جنوبی,South Khorasan,زیرکوه,3,3,1404
+khorasan-south,خراسان جنوبی,South Khorasan,خوسف,2,2,1404
+khorasan-south,خراسان جنوبی,South Khorasan,طبس,2,2,1404
+khorasan-south,خراسان جنوبی,South Khorasan,عشق آباد,1,1,1404
+lorestan,لرستان,Lorestan,الیگودرز,5,5,1404
+lorestan,لرستان,Lorestan,بروجرد,5,5,1404
+lorestan,لرستان,Lorestan,خرم آباد,7,7,1404
+lorestan,لرستان,Lorestan,دلفان,3,3,1404
+lorestan,لرستان,Lorestan,دورود,2,2,1404
+lorestan,لرستان,Lorestan,کوهدشت,4,4,1404
+lorestan,لرستان,Lorestan,ازنا,2,2,1404
+lorestan,لرستان,Lorestan,پلدختر,2,2,1404
+lorestan,لرستان,Lorestan,سلسله,2,2,1404
+lorestan,لرستان,Lorestan,چگنی,3,3,1404
+lorestan,لرستان,Lorestan,رومشکان,2,2,1404
+lorestan,لرستان,Lorestan,معمولان,1,1,1404
+markazi,مرکزی,Markazi,اراک,4,4,1404
+markazi,مرکزی,Markazi,آشتیان,1,1,1404
+markazi,مرکزی,Markazi,تفرش,1,1,1404
+markazi,مرکزی,Markazi,خمین,2,2,1404
+markazi,مرکزی,Markazi,دلیجان,2,2,1404
+markazi,مرکزی,Markazi,ساوه,4,4,1404
+markazi,مرکزی,Markazi,شازند,6,6,1404
+markazi,مرکزی,Markazi,محلات,2,2,1404
+markazi,مرکزی,Markazi,زرندیه,5,5,1404
+markazi,مرکزی,Markazi,کمیجان,2,2,1404
+markazi,مرکزی,Markazi,خنداب,2,2,1404
+markazi,مرکزی,Markazi,فراهان,3,3,1404
+mazandaran,مازندران,Mazandaran,آمل,6,6,1404
+mazandaran,مازندران,Mazandaran,بابل,7,7,1404
+mazandaran,مازندران,Mazandaran,بهشهر,3,3,1404
+mazandaran,مازندران,Mazandaran,تنکابن,4,4,1404
+mazandaran,مازندران,Mazandaran,رامسر,3,3,1404
+mazandaran,مازندران,Mazandaran,ساری,6,6,1404
+mazandaran,مازندران,Mazandaran,سوادکوه,3,3,1404
+mazandaran,مازندران,Mazandaran,قایم شهر,2,2,1404
+mazandaran,مازندران,Mazandaran,نور,5,5,1404
+mazandaran,مازندران,Mazandaran,نوشهر,3,3,1404
+mazandaran,مازندران,Mazandaran,بابلسر,3,3,1404
+mazandaran,مازندران,Mazandaran,محمودآباد,2,2,1404
+mazandaran,مازندران,Mazandaran,نکا,1,1,1404
+mazandaran,مازندران,Mazandaran,چالوس,3,3,1404
+mazandaran,مازندران,Mazandaran,جویبار,3,3,1404
+mazandaran,مازندران,Mazandaran,گلوگاه,1,1,1404
+mazandaran,مازندران,Mazandaran,فریدونکنار,2,2,1404
+mazandaran,مازندران,Mazandaran,عباس آباد,3,3,1404
+mazandaran,مازندران,Mazandaran,میاندورود,2,2,1404
+mazandaran,مازندران,Mazandaran,سیمرغ,1,1,1404
+mazandaran,مازندران,Mazandaran,سوادکوه شمالی,1,1,1404
+mazandaran,مازندران,Mazandaran,کلاردشت,1,1,1404
+qazvin,قزوین,Qazvin,بویین زهرا,6,6,1404
+qazvin,قزوین,Qazvin,تاکستان,5,5,1404
+qazvin,قزوین,Qazvin,قزوین,7,7,1404
+qazvin,قزوین,Qazvin,آبیک,4,4,1404
+qazvin,قزوین,Qazvin,البرز,4,4,1404
+qazvin,قزوین,Qazvin,آوج,2,2,1404
+qom,قم,Qom,قم,4,4,1404
+qom,قم,Qom,جعفرآباد,2,2,1404
+qom,قم,Qom,کهک,1,1,1404
+semnan,سمنان,Semnan,دامغان,4,4,1404
+semnan,سمنان,Semnan,سمنان,1,1,1404
+semnan,سمنان,Semnan,شاهرود,6,6,1404
+semnan,سمنان,Semnan,گرمسار,2,2,1404
+semnan,سمنان,Semnan,مهدی شهر,3,3,1404
+semnan,سمنان,Semnan,آرادان,2,2,1404
+semnan,سمنان,Semnan,میامی,2,2,1404
+semnan,سمنان,Semnan,سرخه,1,1,1404
+sistan-baluchestan,سیستان و بلوچستان,Sistan and Baluchestan,ایرانشهر,2,2,1404
+sistan-baluchestan,سیستان و بلوچستان,Sistan and Baluchestan,چاه بهار,2,2,1404
+sistan-baluchestan,سیستان و بلوچستان,Sistan and Baluchestan,خاش,3,3,1404
+sistan-baluchestan,سیستان و بلوچستان,Sistan and Baluchestan,زابل,2,2,1404
+sistan-baluchestan,سیستان و بلوچستان,Sistan and Baluchestan,زاهدان,3,3,1404
+sistan-baluchestan,سیستان و بلوچستان,Sistan and Baluchestan,سراوان,5,5,1404
+sistan-baluchestan,سیستان و بلوچستان,Sistan and Baluchestan,نیک شهر,3,3,1404
+sistan-baluchestan,سیستان و بلوچستان,Sistan and Baluchestan,راسک,3,3,1404
+sistan-baluchestan,سیستان و بلوچستان,Sistan and Baluchestan,کنارک,1,1,1404
+sistan-baluchestan,سیستان و بلوچستان,Sistan and Baluchestan,زهک,2,2,1404
+sistan-baluchestan,سیستان و بلوچستان,Sistan and Baluchestan,هیرمند,2,2,1404
+sistan-baluchestan,سیستان و بلوچستان,Sistan and Baluchestan,دلگان,2,2,1404
+sistan-baluchestan,سیستان و بلوچستان,Sistan and Baluchestan,مهرستان,2,2,1404
+sistan-baluchestan,سیستان و بلوچستان,Sistan and Baluchestan,سیب و سوران,3,3,1404
+sistan-baluchestan,سیستان و بلوچستان,Sistan and Baluchestan,نیمروز,1,1,1404
+sistan-baluchestan,سیستان و بلوچستان,Sistan and Baluchestan,هامون,2,2,1404
+sistan-baluchestan,سیستان و بلوچستان,Sistan and Baluchestan,میرجاوه,3,3,1404
+sistan-baluchestan,سیستان و بلوچستان,Sistan and Baluchestan,قصرقند,2,2,1404
+sistan-baluchestan,سیستان و بلوچستان,Sistan and Baluchestan,فنوج,2,2,1404
+sistan-baluchestan,سیستان و بلوچستان,Sistan and Baluchestan,بمپور,3,3,1404
+sistan-baluchestan,سیستان و بلوچستان,Sistan and Baluchestan,تفتان,1,1,1404
+sistan-baluchestan,سیستان و بلوچستان,Sistan and Baluchestan,دشتیاری,2,2,1404
+sistan-baluchestan,سیستان و بلوچستان,Sistan and Baluchestan,سرباز,1,1,1404
+sistan-baluchestan,سیستان و بلوچستان,Sistan and Baluchestan,گلشن,1,1,1404
+sistan-baluchestan,سیستان و بلوچستان,Sistan and Baluchestan,لاشار,1,1,1404
+sistan-baluchestan,سیستان و بلوچستان,Sistan and Baluchestan,زرآباد,1,1,1404
+tehran,تهران,Tehran,تهران,1,1,1404
+tehran,تهران,Tehran,دماوند,5,5,1404
+tehran,تهران,Tehran,ری,6,6,1404
+tehran,تهران,Tehran,شمیرانات,4,4,1404
+tehran,تهران,Tehran,ورامین,2,2,1404
+tehran,تهران,Tehran,شهریار,10,10,1404
+tehran,تهران,Tehran,اسلامشهر,6,6,1404
+tehran,تهران,Tehran,رباط‌کریم,3,3,1404
+tehran,تهران,Tehran,پاکدشت,3,3,1404
+tehran,تهران,Tehran,فیروزکوه,2,2,1404
+tehran,تهران,Tehran,قدس,1,1,1404
+tehran,تهران,Tehran,ملارد,2,2,1404
+tehran,تهران,Tehran,پیشوا,2,2,1404
+tehran,تهران,Tehran,بهارستان,3,3,1404
+tehran,تهران,Tehran,پردیس,4,4,1404
+tehran,تهران,Tehran,قرچک,1,1,1404
+yazd,یزد,Yazd,اردکان,4,4,1404
+yazd,یزد,Yazd,بافق,1,1,1404
+yazd,یزد,Yazd,تفت,3,3,1404
+yazd,یزد,Yazd,مهریز,1,1,1404
+yazd,یزد,Yazd,یزد,4,4,1404
+yazd,یزد,Yazd,میبد,3,3,1404
+yazd,یزد,Yazd,ابرکوه,2,2,1404
+yazd,یزد,Yazd,اشکذر,3,3,1404
+yazd,یزد,Yazd,خاتم,1,1,1404
+yazd,یزد,Yazd,بهاباد,1,1,1404
+yazd,یزد,Yazd,مروست,1,1,1404
+yazd,یزد,Yazd,زارچ,1,1,1404
+zanjan,زنجان,Zanjan,ابهر,3,3,1404
+zanjan,زنجان,Zanjan,خدابنده,7,7,1404
+zanjan,زنجان,Zanjan,زنجان,3,3,1404
+zanjan,زنجان,Zanjan,ایجرود,2,2,1404
+zanjan,زنجان,Zanjan,خرمدره,1,1,1404
+zanjan,زنجان,Zanjan,طارم,3,3,1404
+zanjan,زنجان,Zanjan,ماهنشان,2,2,1404
+zanjan,زنجان,Zanjan,سلطانیه,2,2,1404
