@@ -188,9 +188,10 @@
   async function loadGeo() {
     try {
       status && (status.textContent = "Loading…");
-      const res = await fetch("data/geo/iran-provinces.geojson", {
-        cache: "no-store",
-      });
+      const res = await fetch("data/geo/iran-provinces.geojson");
+      if (!res.ok) {
+        throw new Error(`GeoJSON request failed: HTTP ${res.status}`);
+      }
       const data = await res.json();
 
       geojson = L.geoJSON(data, {
