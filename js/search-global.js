@@ -154,11 +154,13 @@
       const label = showLabel(p);
       const html = highlight(label, q);
       return `
-        <button type="button" role="option" class="sb-item" data-id="${p.id}" aria-selected="${i===0?'true':'false'}">
+        <button type="button" role="option" id="sb-option-${i}" class="sb-item" data-id="${p.id}" aria-selected="${i===0?'true':'false'}">
           <span class="sb-label">${html}</span>
         </button>
       `;
     }).join("");
+    activeIndex = list.children.length ? 0 : -1;
+    if (activeIndex >= 0) input.setAttribute("aria-activedescendant", list.children[activeIndex].id);
     // basic item styles
     list.querySelectorAll(".sb-item").forEach(btn=>{
       Object.assign(btn.style, {
